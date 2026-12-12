@@ -1,0 +1,9 @@
+{
+  "name": "notes-app",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm -r --parallel dev",
+    "test": "pnpm -r test",
+    "build": "pnpm -r build"
+  }
+}
